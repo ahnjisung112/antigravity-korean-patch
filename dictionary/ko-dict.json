@@ -1399,7 +1399,19 @@
     "Gemini Models": "Gemini 모델",
     "Claude and GPT models": "Claude 및 GPT 모델",
     "Weekly Limit Remaining": "주간 남은 한도",
-    "Five Hour Limit Remaining": "5시간 남은 한도"
+    "Five Hour Limit Remaining": "5시간 남은 한도",
+    "Yes, allow": "예, 허용",
+    "Yes, allow this download": "예, 이 다운로드 허용",
+    "Yes, allow for this task": "예, 이 작업에서 허용",
+    "Yes, allow this time": "예, 이번만 허용",
+    "Yes, save rule in this conversation": "예, 이 대화에 규칙 저장",
+    "Yes, and always allow in this conversation": "예, 이 대화에서 항상 허용",
+    "Yes, allow for this conversation": "예, 이 대화에서 허용",
+    "Yes, and always allow": "예, 항상 허용",
+    "No": "아니요",
+    "(tell the agent what to do instead)": "(대신 수행할 작업을 에이전트에게 알려주세요)",
+    "Skip": "건너뛰기",
+    "Submit": "제출"
   },
   "patterns": [
     {
@@ -1433,6 +1445,30 @@
     {
       "regex": "^You have used some of your 5-hour limit, it will fully refresh in (.+)\\.$",
       "replace": "5시간 한도의 일부를 사용했습니다. $1 후에 완전히 초기화됩니다."
+    },
+    {
+      "regex": "^Allow (.+)\\?$",
+      "replace": "$1 실행을 허용할까요?"
+    },
+    {
+      "regex": "^Yes, and always allow '(.+)' in this conversation$",
+      "replace": "예, 이 대화에서 '$1' 항상 허용"
+    },
+    {
+      "regex": "^Yes, save rule for '(.+)' in this conversation$",
+      "replace": "예, 이 대화에 '$1' 규칙 저장"
+    },
+    {
+      "regex": "^Yes, allow downloads from (.+) for this run$",
+      "replace": "예, 이번 실행에서 $1 다운로드 허용"
+    },
+    {
+      "regex": "^Yes, allow downloads from (.+) in this conversation$",
+      "replace": "예, 이 대화에서 $1 다운로드 허용"
+    },
+    {
+      "regex": "^Yes, allow (.+) in this conversation$",
+      "replace": "예, 이 대화에서 $1 허용"
     }
   ]
 }
