@@ -1,0 +1,8 @@
+build/
+dist/
+extracted/
+__pycache__/
+*.pyc
+*.spec
+*.asar
+*.asar.bak
